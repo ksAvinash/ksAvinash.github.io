@@ -33,7 +33,7 @@
     "@typescript-eslint/eslint-plugin": "^8.54.0",
     "@typescript-eslint/parser": "^8.54.0",
     "@vitejs/plugin-react": "^4.4.1",
-    "axios": "^1.10.0",
+    "axios": "^1.13.6",
     "daisyui": "^5.0.43",
     "date-fns": "^4.1.0",
     "eslint": "^8.57.0",
